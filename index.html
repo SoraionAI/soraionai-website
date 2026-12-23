@@ -7,6 +7,9 @@
 <title>SoraionAI — Sora-Sink | Open Hinglish + English AI Models</title>
 <meta name="description" content="SoraionAI builds Sora-Sink, open AI models that speak Hinglish and English. Download the free GGUF weights on Hugging Face and run them on your own machine — no API key." />
 <meta name="keywords" content="SoraionAI, Sora-Sink, Hinglish AI, Hinglish AI model, open AI models India, free AI model download, GGUF model, run AI locally, Qwen3 fine-tune, Indian AI startup, soraionai.in" />
+<meta name="application-name" content="SoraionAI" />
+<meta name="apple-mobile-web-app-title" content="SoraionAI" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
 <meta name="author" content="Bhavesh Jugesh Kori, SoraionAI" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
 <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
@@ -39,6 +42,10 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231C1917'/%3E%3Crect x='14' y='14' width='32' height='32' rx='8' fill='%23FAF7F2'/%3E%3Crect x='54' y='14' width='32' height='32' rx='16' fill='none' stroke='%23FAF7F2' stroke-width='6'/%3E%3Crect x='14' y='54' width='32' height='32' rx='16' fill='none' stroke='%23FAF7F2' stroke-width='6'/%3E%3Crect x='54' y='54' width='32' height='32' rx='8' fill='%23E07856'/%3E%3C/svg%3E" type="image/svg+xml" />
 <link rel="icon" href="data:image/png;base64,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" type="image/png" sizes="512x512" />
 <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+<link rel="icon" href="data:image/x-icon;base64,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" sizes="any" />
+<link rel="manifest" href="data:application/octet-stream;base64,ewogICJuYW1lIjogIlNvcmFpb25BSSBcdTIwMTQgU29yYS1TaW5rIiwKICAic2hvcnRfbmFtZSI6ICJTb3JhaW9uQUkiLAogICJkZXNjcmlwdGlvbiI6ICJTb3JhaW9uQUkgYnVpbGRzIFNvcmEtU2luaywgb3BlbiBBSSBtb2RlbHMgdGhhdCBzcGVhayBIaW5nbGlzaCBhbmQgRW5nbGlzaC4gRG93bmxvYWQgdGhlIGZyZWUgR0dVRiB3ZWlnaHRzIG9uIEh1Z2dpbmcgRmFjZSBhbmQgcnVuIHRoZW0gb24geW91ciBvd24gbWFjaGluZSBcdTIwMTQgbm8gQVBJIGtleS4iLAogICJsYW5nIjogImVuLUlOIiwKICAic3RhcnRfdXJsIjogIi8iLAogICJzY29wZSI6ICIvIiwKICAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjRkFGN0YyIiwKICAidGhlbWVfY29sb3IiOiAiIzFDMTkxNyIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogIi9hc3NldHMvbG9nby5wbmciLAogICAgICAic2l6ZXMiOiAiNTEyeDUxMiIsCiAgICAgICJ0eXBlIjogImltYWdlL3BuZyIsCiAgICAgICJwdXJwb3NlIjogImFueSIKICAgIH0KICBdCn0K" />
+<link rel="dns-prefetch" href="https://huggingface.co" />
+<link rel="dns-prefetch" href="https://github.com" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -47,6 +54,7 @@
       "@type": "Organization",
       "@id": "https://www.soraionai.in/#organization",
       "name": "SoraionAI",
+      "alternateName": "Soraion AI",
       "url": "https://www.soraionai.in/",
       "logo": {
         "@type": "ImageObject",
@@ -58,6 +66,12 @@
       "slogan": "AI, aapki bhasha mein — AI that speaks your language.",
       "description": "SoraionAI is an independent AI project from Ahmedabad, India, building open models for the way India actually talks — Hinglish and English.",
       "email": "bhavesh@soraionai.in",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "email": "bhavesh@soraionai.in",
+        "contactType": "customer support",
+        "availableLanguage": ["en", "hi"]
+      },
       "founder": {
         "@type": "Person",
         "name": "Bhavesh Jugesh Kori",
@@ -148,13 +162,73 @@
   ]
 }
 </script>
+<script type="application/ld+json" id="pageSchema">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.soraionai.in/#webpage",
+      "url": "https://www.soraionai.in/",
+      "name": "SoraionAI — Sora-Sink | Open Hinglish + English AI Models",
+      "description": "SoraionAI builds Sora-Sink, open AI models that speak Hinglish and English. Download the free GGUF weights on Hugging Face and run them on your own machine — no API key.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+        "@id": "https://www.soraionai.in/#website"
+      },
+      "about": {
+        "@id": "https://www.soraionai.in/#organization"
+      },
+      "primaryImageOfPage": "https://www.soraionai.in/assets/og-image.png",
+      "dateModified": "2026-12-23"
+    },
+    {
+      "@type": "SiteNavigationElement",
+      "position": 1,
+      "name": "Home",
+      "url": "https://www.soraionai.in/"
+    },
+    {
+      "@type": "SiteNavigationElement",
+      "position": 2,
+      "name": "Models",
+      "url": "https://www.soraionai.in/models"
+    },
+    {
+      "@type": "SiteNavigationElement",
+      "position": 3,
+      "name": "Docs",
+      "url": "https://www.soraionai.in/docs"
+    },
+    {
+      "@type": "SiteNavigationElement",
+      "position": 4,
+      "name": "Blog",
+      "url": "https://www.soraionai.in/blog"
+    },
+    {
+      "@type": "SiteNavigationElement",
+      "position": 5,
+      "name": "About",
+      "url": "https://www.soraionai.in/about"
+    },
+    {
+      "@type": "SiteNavigationElement",
+      "position": 6,
+      "name": "Contact",
+      "url": "https://www.soraionai.in/contact"
+    }
+  ]
+}
+</script>
 <script>document.documentElement.classList.add("js");</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;display=swap" /></noscript>
 <style>
   :root{
-    --bg:#FAF7F2; --ink:#1C1917; --muted:#78716C; --accent:#C75B39;
+    --bg:#FAF7F2; --ink:#1C1917; --muted:#655F5A; --accent:#A84626;
     --accent-ink:#FFFFFF; --line:#E7E0D4; --panel:#FFFFFF; --panel-2:#F3EDE2;
     --code-bg:#1C1917; --code-ink:#FAF7F2; --code-dim:#A8A29E; --code-acc:#E07856;
     --shadow:0 24px 60px rgba(28,25,23,.10);
@@ -167,7 +241,7 @@
     }
   }
   :root[data-theme="light"]{
-    --bg:#FAF7F2; --ink:#1C1917; --muted:#78716C; --accent:#C75B39;
+    --bg:#FAF7F2; --ink:#1C1917; --muted:#655F5A; --accent:#A84626;
     --accent-ink:#FFFFFF; --line:#E7E0D4; --panel:#FFFFFF; --panel-2:#F3EDE2;
     --shadow:0 24px 60px rgba(28,25,23,.10);
   }
@@ -192,10 +266,7 @@
   .mono{font-family:"IBM Plex Mono", ui-monospace, monospace}
   h1,h2,h3{font-family:"Fraunces", Georgia, serif; font-weight:500; line-height:1.08; margin:0; letter-spacing:-.01em}
   p{margin:0}
-
-  /* ---------- header / navbar ---------- */
-  /* Chaar Dabbe logo tile: dark plate on light theme, cream plate on dark,
-     so the mark stays crisp and visible in both modes (brand-kit geometry) */
+  
   :root{--logo-plate:#1C1917; --logo-ink:#FAF7F2; --logo-accent:#E07856}
   @media (prefers-color-scheme: dark){
     :root{--logo-plate:#FAF7F2; --logo-ink:#1C1917; --logo-accent:#C75B39}
@@ -207,7 +278,6 @@
   .logo-mark .box{fill:var(--logo-ink)}
   .logo-mark .box.outline{fill:none; stroke:var(--logo-ink); stroke-width:6}
   .logo-mark .box.accent{fill:var(--logo-accent)}
-
   header{
     position:sticky; top:0; z-index:50;
     background:color-mix(in srgb, var(--bg) 86%, transparent);
@@ -274,8 +344,7 @@
   #menuBtn.open span:nth-child(2){opacity:0; transform:scaleX(.4)}
   #menuBtn.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
   section[id], .hero, main[id]{scroll-margin-top:92px}
-
-  /* ---------- hero ---------- */
+  
   .hero{padding:96px 0 72px; position:relative; overflow:hidden}
   .hero-grid{display:grid; grid-template-columns:1.15fr .85fr; gap:64px; align-items:center}
   .kicker{font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--accent); letter-spacing:.14em; text-transform:uppercase; margin-bottom:26px; display:flex; align-items:center; gap:12px}
@@ -297,8 +366,7 @@
   .btn.ghost:hover{background:var(--panel-2)}
   .btn svg{width:16px; height:16px; flex:none}
   .hero-note{margin-top:22px; font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--muted)}
-
-  /* chat example card */
+  
   .chat{
     background:var(--panel); border:1px solid var(--line); border-radius:24px;
     box-shadow:var(--shadow); padding:26px 26px 22px; position:relative;
@@ -314,8 +382,7 @@
   .route-tag::before{content:""; width:6px; height:6px; border-radius:50%; background:var(--accent); flex:none}
   .route-tag.right{justify-content:flex-end; margin-right:4px}
   .chat-foot{font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--muted); border-top:1px solid var(--line); padding-top:16px; margin-top:4px}
-
-  /* stats strip */
+  
   .stats{border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
   .stats .wrap{display:grid; grid-template-columns:repeat(4,1fr)}
   .stat{padding:34px 28px 34px 0}
@@ -323,15 +390,13 @@
   .stat .num{font-family:"Fraunces",Georgia,serif; font-size:clamp(34px,4.5vw,52px); line-height:1; font-weight:500}
   .stat .num span{color:var(--accent)}
   .stat .lbl{font-family:"IBM Plex Mono",monospace; font-size:12.5px; color:var(--muted); margin-top:10px; line-height:1.5}
-
-  /* ---------- sections ---------- */
+  
   section{padding:104px 0}
   .sec-head{max-width:44em; margin-bottom:56px}
   .sec-head h2{font-size:clamp(38px,5.5vw,60px)}
   .sec-head h2 em{font-style:italic; color:var(--accent)}
   .sec-head p{margin-top:20px; font-size:20px; color:var(--muted); line-height:1.55}
-
-  /* model rows */
+  
   .model{
     display:grid; grid-template-columns:64px 1fr auto; gap:28px; align-items:start;
     padding:44px 0; border-top:1px solid var(--line);
@@ -347,8 +412,7 @@
   .model .dl{display:flex; flex-direction:column; align-items:flex-end; gap:12px; padding-top:6px}
   .model .size{font-family:"Fraunces",Georgia,serif; font-size:30px; line-height:1}
   .model .size small{font-size:15px; color:var(--muted)}
-
-  /* how it works */
+  
   .how{background:var(--panel-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line); transition:background .3s}
   .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:0; border:1px solid var(--line); border-radius:24px; overflow:hidden; background:var(--panel)}
   .step{padding:40px 34px 44px}
@@ -357,8 +421,7 @@
   .step h3{font-size:26px; margin-bottom:12px}
   .step p{color:var(--muted); font-size:16.5px; line-height:1.6}
   .step .ex{margin-top:20px; font-family:"IBM Plex Mono",monospace; font-size:13px; background:var(--panel-2); border-radius:12px; padding:12px 15px; line-height:1.6; color:var(--ink)}
-
-  /* router demo */
+  
   .demo{margin-top:56px; background:var(--panel); border:1px solid var(--line); border-radius:24px; padding:36px; box-shadow:var(--shadow)}
   .demo h3{font-size:24px; margin-bottom:8px}
   .demo .sub{color:var(--muted); font-size:16.5px; margin-bottom:26px}
@@ -379,8 +442,7 @@
   .arrow{display:flex; align-items:center; color:var(--accent); font-size:22px}
   .demo-answer{margin-top:28px; border-top:1px solid var(--line); padding-top:24px; font-size:18px; line-height:1.6; min-height:3.2em}
   .demo-answer .who{font-family:"IBM Plex Mono",monospace; font-size:12px; color:var(--accent); letter-spacing:.1em; text-transform:uppercase; display:block; margin-bottom:8px}
-
-  /* build / code */
+  
   .build-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:64px; align-items:start}
   .build-copy h2{font-size:clamp(38px,5vw,56px)}
   .build-copy h2 em{font-style:italic; color:var(--accent)}
@@ -400,8 +462,7 @@
   pre{margin:0; padding:26px; overflow-x:auto; white-space:pre-wrap; overflow-wrap:anywhere; font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:13.5px; line-height:1.75}
   pre .dim{color:var(--code-dim)} pre .acc{color:var(--code-acc)} pre .str{color:#C9D6A3}
   .code-pane{display:none} .code-pane.active{display:block}
-
-  /* honest / about */
+  
   .about{border-top:1px solid var(--line)}
   .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:64px}
   .about h2{font-size:clamp(34px,4.5vw,50px)}
@@ -412,15 +473,13 @@
   .fact:first-child{border-top:0; padding-top:6px}
   .fact .k{font-family:"IBM Plex Mono",monospace; font-size:12.5px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); padding-top:4px; flex:none}
   .fact .v{text-align:right}
-
-  /* final CTA */
+  
   .final{text-align:center; padding:120px 0}
   .final svg{width:72px; height:72px; margin:0 auto 36px}
   .final h2{font-size:clamp(42px,7vw,80px); max-width:14em; margin:0 auto}
   .final h2 em{font-style:italic; color:var(--accent)}
   .final p{margin:26px auto 0; color:var(--muted); font-size:20px; max-width:36em; line-height:1.6}
   .final .cta-row{justify-content:center}
-
   footer{border-top:1px solid var(--line); padding:52px 0 64px}
   .foot{display:flex; gap:32px; flex-wrap:wrap; align-items:flex-start}
   .foot .brand{font-size:21px; padding:6px 2px}
@@ -431,9 +490,7 @@
   .foot nav a:hover{color:var(--ink)}
   .credit{margin-top:36px; padding-top:28px; border-top:1px solid var(--line); color:var(--muted); font-size:15.5px; line-height:1.7; display:flex; justify-content:space-between; gap:24px; flex-wrap:wrap}
   .credit .mono{font-size:12.5px}
-
-
-  /* ---------- motion & polish ---------- */
+  
   #scrollProgress{
     position:fixed; top:0; left:0; right:0; height:3px; z-index:80;
     background:linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 45%, #E9B44C));
@@ -442,8 +499,7 @@
   header{transition:box-shadow .35s ease, background .35s ease; animation:headerIn .7s ease backwards}
   header.scrolled{box-shadow:0 14px 36px color-mix(in srgb, var(--ink) 12%, transparent)}
   @keyframes headerIn{from{opacity:0; transform:translateY(-14px)} to{opacity:1; transform:none}}
-
-  /* logo: four boxes assemble inside the tile, accent box keeps a soft pulse */
+  
   .logo-mark .box{transform-box:fill-box; transform-origin:center}
   header .brand svg .box{animation:logoAssemble .8s cubic-bezier(.2,.7,.25,1.25) backwards}
   header .brand svg .b2{animation-delay:.09s}
@@ -456,8 +512,7 @@
   .final .reveal.in svg .b2{animation-delay:.1s}
   .final .reveal.in svg .b3{animation-delay:.2s}
   .final .reveal.in svg .b4{animation:logoAssemble .85s cubic-bezier(.2,.7,.25,1.25) .3s backwards, accentPulse 3.6s ease-in-out 2s infinite}
-
-  /* hero: warm glow + travelling orange line */
+  
   .hero::before{
     content:""; position:absolute; inset:-22% -10%; pointer-events:none;
     background:
@@ -473,8 +528,7 @@
   .hero .wrap{position:relative; z-index:1}
   @keyframes heroGlow{from{transform:translate3d(-1.5%,1%,0) scale(1)} to{transform:translate3d(1.5%,-1.5%,0) scale(1.06)}}
   @keyframes lineFlow{from{background-position:200% 0} to{background-position:-200% 0}}
-
-  /* hero entrance */
+  
   .hero .hero-badge{animation:heroIn .8s ease .05s backwards}
   .hero .kicker::before{transform-origin:left; animation:lineGrow .9s cubic-bezier(.2,.7,.2,1) .25s backwards}
   .hero h1{animation:heroIn .95s cubic-bezier(.2,.7,.2,1) .16s backwards}
@@ -486,8 +540,7 @@
   @keyframes chatIn{from{opacity:0; transform:translateY(38px) scale(.975)} to{opacity:1; transform:none}}
   @keyframes lineGrow{from{transform:scaleX(0)} to{transform:scaleX(1)}}
   @keyframes riseIn{from{opacity:0; transform:translateY(24px)} to{opacity:1; transform:none}}
-
-  /* chat example sequence + typing dots */
+  
   .chat{transition:box-shadow .45s ease, transform .45s ease}
   .chat:hover{transform:translateY(-3px); box-shadow:0 34px 74px color-mix(in srgb, var(--ink) 15%, transparent)}
   .chat .seq-item{transition:opacity .45s ease, transform .45s ease}
@@ -497,8 +550,7 @@
   .typing-dots span:nth-child(2){animation-delay:.15s}
   .typing-dots span:nth-child(3){animation-delay:.3s}
   @keyframes typingBounce{0%,60%,100%{transform:translateY(0); opacity:.45} 30%{transform:translateY(-5px); opacity:1}}
-
-  /* scroll reveal (only hidden when JS can reveal it) */
+  
   html.js .reveal{opacity:0; transform:translateY(30px); transition:opacity .75s ease, transform .75s cubic-bezier(.2,.7,.2,1), box-shadow .4s ease, border-color .35s ease, background .35s ease}
   html.js .reveal.in{opacity:1; transform:none}
   html.js .steps .step{opacity:0; transform:translateY(20px)}
@@ -519,8 +571,7 @@
   html.js .about-grid > div:last-child.in .fact:nth-child(5){animation-delay:.28s}
   html.js .about-grid > div:last-child.in .fact:nth-child(6){animation-delay:.35s}
   @keyframes factIn{from{opacity:0; transform:translateX(18px)} to{opacity:1; transform:none}}
-
-  /* model rows become liftable cards on hover */
+  
   .model{
     position:relative; margin:0 -24px; padding-left:24px; padding-right:24px;
     border:1px solid transparent; border-top-color:var(--line); border-radius:24px;
@@ -535,8 +586,7 @@
   .model:hover .idx{transform:translateY(-3px)}
   .spec{transition:border-color .25s ease, color .25s ease, transform .25s ease}
   .spec:hover{border-color:var(--accent); color:var(--ink); transform:translateY(-2px)}
-
-  /* steps, stats, code card */
+  
   .step{transition:background .35s ease}
   .step:hover{background:color-mix(in srgb, var(--accent) 5%, var(--panel))}
   .step .n{transition:transform .35s ease, border-color .35s ease, background .35s ease}
@@ -545,8 +595,7 @@
   .stat:hover .num{transform:translateY(-3px)}
   .code-card{transition:box-shadow .45s ease}
   .code-card:hover{box-shadow:0 34px 74px color-mix(in srgb, var(--ink) 18%, transparent)}
-
-  /* buttons & nav */
+  
   .btn{transition:transform .25s cubic-bezier(.2,.7,.2,1), box-shadow .3s ease, opacity .2s, background .2s, border-color .25s}
   .btn:hover{transform:translateY(-2px)}
   .btn.primary:hover{opacity:1; box-shadow:0 16px 34px color-mix(in srgb, var(--accent) 36%, transparent)}
@@ -561,8 +610,7 @@
   .demo-btns button{transition:border-color .2s, background .2s, transform .25s ease, box-shadow .3s ease}
   .demo-btns button:hover{transform:translateY(-2px); box-shadow:0 10px 24px color-mix(in srgb, var(--ink) 10%, transparent)}
   .demo-btns button.active{box-shadow:0 12px 28px color-mix(in srgb, var(--accent) 32%, transparent)}
-
-  /* routing demo: travelling chip, node pulse, answer swap */
+  
   .flow{position:relative}
   .route-chip{
     position:absolute; left:0; top:0; width:14px; height:14px; border-radius:50%;
@@ -577,7 +625,6 @@
   @keyframes arrowPulse{from{opacity:.35} to{opacity:1}}
   #answerText{display:inline-block; transition:opacity .3s ease, transform .3s ease}
   .demo-answer.swap #answerText{opacity:0; transform:translateY(7px)}
-
   @media (max-width:640px){
     .model{margin:0 -12px; padding-left:12px; padding-right:12px; border-radius:18px}
     .hero::before{inset:-12% -30%}
@@ -595,9 +642,7 @@
     .demo-btns button:hover, .spec:hover, .stat:hover .num, .brand:hover svg,
     .step:hover .n, .model:hover .idx, #themeBtn:hover svg{transform:none}
   }
-
-
-  /* ---------- sub-pages (hash views) ---------- */
+  
   .page{display:none; padding:84px 0 104px; animation:heroIn .7s cubic-bezier(.2,.7,.2,1) backwards}
   body[data-view="about"] #page-about, body[data-view="models"] #page-models,
   body[data-view="docs"] #page-docs, body[data-view="blog"] #page-blog,
@@ -644,7 +689,7 @@
   .note-box{margin-top:44px; max-width:52em; border:1px solid var(--line); background:var(--panel-2); border-radius:20px; padding:26px 30px; color:var(--muted); font-size:17px; line-height:1.65}
   .note-box strong{color:var(--ink)}
   .foot-cols{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:40px}
-  .foot-col h4{font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:6px 0 14px; font-weight:500}
+  .foot-col .foot-h{font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin:6px 0 14px; font-weight:500}
   .foot-col a{display:block; font-size:16px; color:var(--muted); text-decoration:none; padding:6px 0}
   .foot-col a:hover{color:var(--accent)}
   .foot-brand p{color:var(--muted); font-size:16px; line-height:1.65; margin-top:16px; max-width:22em}
@@ -656,8 +701,7 @@
     .foot-cols{grid-template-columns:1fr; gap:28px}
   }
   @media (prefers-reduced-motion: reduce){ .card:hover, a.contact-card:hover{transform:none} }
-
-  /* ---------- navbar: mobile hamburger panel ---------- */
+  
   @media (max-width:860px){
     .nav{min-height:64px; gap:10px}
     .brand{font-size:21px; gap:10px; padding:8px 2px}
@@ -665,7 +709,6 @@
     #themeBtn{margin-left:auto}
     html.js #menuBtn{display:inline-flex}
     html.js .nav{flex-wrap:nowrap}
-    /* no-JS fallback: links wrap under the brand instead of hiding */
     nav.links{flex-wrap:wrap; margin-left:0}
     html.js nav.links{
       display:none;
@@ -700,8 +743,7 @@
     #themeBtn, #menuBtn{width:42px; height:42px}
     .nav{gap:8px}
   }
-
-  /* ---------- mobile ---------- */
+  
   @media (max-width:900px){
     .hero-grid,.build-grid,.about-grid{grid-template-columns:1fr; gap:48px}
     .steps{grid-template-columns:1fr}
@@ -729,8 +771,7 @@
     .fact{flex-direction:column; gap:4px}
     .fact .v{text-align:left}
   }
-
-  /* ---------- full navbar + polish ---------- */
+  
   .topbar{background:color-mix(in srgb, var(--accent) 13%, var(--bg)); border-bottom:1px solid var(--line)}
   .topbar-in{display:flex; align-items:center; justify-content:center; gap:12px; min-height:38px; padding-top:6px; padding-bottom:6px;
     font-family:"IBM Plex Mono",monospace; font-size:13px; text-align:center}
@@ -761,8 +802,7 @@
   .nav-cta:hover svg{transform:translateY(2px)}
   #themeBtn{width:42px; height:42px}
   section[id], .hero, main[id]{scroll-margin-top:138px}
-
-  /* hero badge + chips */
+  
   .hero-badge{display:inline-flex; align-items:center; gap:10px; text-decoration:none;
     font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--ink);
     background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:9px 18px 9px 14px;
@@ -774,8 +814,7 @@
   .hero-chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:26px}
   .hero-chips span{font-family:"IBM Plex Mono",monospace; font-size:12.5px; color:var(--muted);
     border:1px solid var(--line); border-radius:999px; padding:6px 13px; background:color-mix(in srgb, var(--panel) 65%, transparent)}
-
-  /* spacing / hierarchy tightening */
+  
   .hero{padding:84px 0 68px}
   section{padding:88px 0}
   .sec-head{margin-bottom:48px}
@@ -789,8 +828,7 @@
   .card:hover, a.contact-card:hover{box-shadow:0 24px 50px color-mix(in srgb, var(--accent) 16%, transparent)}
   footer{padding:60px 0 56px}
   .foot-socials{display:flex; gap:9px; margin-top:20px}
-
-  /* download strip on sub-pages */
+  
   .download-strip{padding:56px 0; border-top:1px solid var(--line);
     background:color-mix(in srgb, var(--accent) 7%, var(--bg))}
   body[data-view="home"] .download-strip{display:none}
@@ -800,8 +838,7 @@
   .strip-copy h2{font-size:clamp(26px,3.4vw,36px)}
   .strip-copy p{color:var(--muted); font-size:17px; line-height:1.6; margin-top:8px; max-width:38em}
   .strip-actions{display:flex; gap:12px; flex-wrap:wrap}
-
-  /* fuller navbar collapses earlier so nothing crowds (6 social icons + CTA) */
+  
   @media (max-width:1220px){
     .nav{grid-template-columns:1fr auto; min-height:64px; gap:10px}
     .brand{font-size:21px; gap:10px; padding:8px 2px}
@@ -839,8 +876,7 @@
   @media (prefers-reduced-motion: reduce){
     .nav-cta:hover, .hero-badge:hover, .icon-btn:hover{transform:none}
   }
-
-  /* ---------- premium polish v2 ---------- */
+  
   :focus-visible{outline:2px solid var(--accent); outline-offset:3px; border-radius:6px}
   .hero{padding:104px 0 84px}
   .hero::before{
@@ -863,14 +899,12 @@
   .chat::after{background:color-mix(in srgb, var(--accent) 10%, var(--panel)); transform:rotate(1.6deg) translate(12px,10px)}
   .chat:hover::before{transform:rotate(-3.4deg) translate(-16px,16px)}
   .chat:hover::after{transform:rotate(2.6deg) translate(18px,14px)}
-
   .spec-table{margin-top:24px; border-top:1px solid var(--line); max-width:560px}
   .spec-table div{display:flex; justify-content:space-between; gap:24px; padding:10px 2px; border-bottom:1px solid var(--line); font-size:15.5px}
   .spec-table dt{font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); padding-top:3px}
   .spec-table dd{margin:0; text-align:right; color:var(--ink)}
   .model .dl .btn{justify-content:center; min-width:168px}
   .model .dl .btn.ghost{min-height:46px; padding:11px 22px; font-size:14px}
-
   .why-grid{display:grid; grid-template-columns:1fr 1fr; gap:20px}
   .why-card{background:var(--panel); border:1px solid var(--line); border-radius:24px; padding:36px 34px; box-shadow:0 10px 30px color-mix(in srgb, var(--ink) 5%, transparent); transition:transform .35s cubic-bezier(.2,.7,.2,1), border-color .3s, box-shadow .35s}
   .why-card:hover{transform:translateY(-5px); border-color:color-mix(in srgb, var(--accent) 60%, var(--line)); box-shadow:0 24px 50px color-mix(in srgb, var(--accent) 15%, transparent)}
@@ -886,7 +920,6 @@
   .compare td:first-child{font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--muted)}
   .compare td:last-child{color:var(--ink); font-weight:600}
   .compare td:nth-child(2){color:var(--muted)}
-
   .use-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:20px}
   .use-card{border:1px solid var(--line); border-radius:24px; padding:32px 28px; background:var(--panel); transition:transform .35s cubic-bezier(.2,.7,.2,1), border-color .3s, box-shadow .35s}
   .use-card:hover{transform:translateY(-5px); border-color:color-mix(in srgb, var(--accent) 60%, var(--line)); box-shadow:0 22px 46px color-mix(in srgb, var(--accent) 14%, transparent)}
@@ -894,7 +927,6 @@
   .use-card h3{font-size:24px; margin-bottom:12px; line-height:1.2}
   .use-card p{color:var(--muted); font-size:16px; line-height:1.62}
   .use-card .ex{margin-top:20px; font-size:15.5px; font-style:italic; color:var(--ink); background:var(--panel-2); border-radius:14px; padding:13px 16px; line-height:1.55}
-
   .road{border-top:1px solid var(--line)}
   .road-item{display:grid; grid-template-columns:170px 1fr auto; gap:28px; align-items:start; padding:32px 0; border-bottom:1px solid var(--line)}
   .road-item .when{font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--muted); padding-top:6px}
@@ -903,7 +935,6 @@
   .status{font-family:"IBM Plex Mono",monospace; font-size:12px; letter-spacing:.08em; text-transform:uppercase; border:1px solid var(--line); border-radius:999px; padding:7px 14px; color:var(--muted); white-space:nowrap; margin-top:4px}
   .status.live{color:var(--accent-ink); background:var(--accent); border-color:var(--accent)}
   .status.next{color:var(--accent); border-color:color-mix(in srgb, var(--accent) 55%, var(--line))}
-
   .faq{max-width:56em}
   .faq details{border-top:1px solid var(--line)}
   .faq details:last-child{border-bottom:1px solid var(--line)}
@@ -914,7 +945,6 @@
   .faq summary:hover{color:var(--accent)}
   .faq .a{padding:0 4px 28px; color:var(--muted); font-size:17.5px; line-height:1.7; max-width:44em}
   .faq .a strong{color:var(--ink)} .faq .a a{color:var(--accent); text-underline-offset:3px}
-
   #backTop{position:fixed; right:22px; z-index:70; width:52px; height:52px; border-radius:999px; cursor:pointer;
     bottom:calc(22px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
     border:1px solid var(--line); background:var(--panel); color:var(--ink);
@@ -926,7 +956,6 @@
   #backTop:hover{border-color:var(--accent); background:var(--panel-2); transform:translateY(-3px)}
   #backTop svg{width:20px; height:20px}
   .credit a{color:var(--muted); text-underline-offset:3px} .credit a:hover{color:var(--accent)}
-
   @media (max-width:1020px){ .use-grid{grid-template-columns:1fr 1fr} }
   @media (max-width:760px){
     .why-grid{grid-template-columns:1fr}
@@ -945,9 +974,7 @@
     .why-card:hover,.use-card:hover,#backTop:hover,.chat:hover::before,.chat:hover::after{transform:none}
     .chat::before{transform:rotate(-2.2deg) translate(-10px,12px)} .chat::after{transform:rotate(1.6deg) translate(12px,10px)}
   }
-
-
-  /* audit fixes: no phone overflow, back-to-top hidden until scrolled */
+  
   .model > *{min-width:0}
   .spec-table{width:100%}
   .spec-table dd{overflow-wrap:anywhere}
@@ -958,8 +985,7 @@
     .model{grid-template-columns:minmax(0,1fr)}
     .model .dl .btn{min-width:0; flex:1 1 150px}
   }
-
-  /* ---------- mobile polish: phones 320–640px ---------- */
+  
   html{-webkit-text-size-adjust:100%; text-size-adjust:100%}
   body{overflow-x:clip}
   img, svg{max-width:100%}
@@ -972,13 +998,10 @@
     .chat:hover::after{transform:rotate(1.6deg) translate(12px,10px)}
   }
   @media (max-width:1120px){
-    /* anchor the menu panel to the sticky header so it spans the full
-       phone width instead of shrinking to its grid column */
     .nav{position:static}
     html.js nav.links{
       top:calc(100% + 8px); left:16px; right:16px;
       justify-self:stretch; align-self:start;
-      /* long menu (10 links) must scroll inside the panel on short screens */
       max-height:calc(100dvh - 132px); overflow-y:auto;
       overscroll-behavior:contain; -webkit-overflow-scrolling:touch;
     }
@@ -1079,10 +1102,24 @@
     html.js nav.links{max-height:calc(100dvh - 108px)}
     html.js nav.links a{min-height:46px; padding:10px 16px}
   }
-
+  
+  .skip-link{position:absolute; left:16px; top:-80px; z-index:100; background:var(--accent); color:var(--accent-ink);
+    font-family:"IBM Plex Mono",monospace; font-size:14px; padding:12px 20px; border-radius:999px; text-decoration:none;
+    transition:top .25s ease}
+  .skip-link:focus{top:14px}
+  .crumbs{margin-bottom:30px}
+  .crumbs ol{display:flex; flex-wrap:wrap; align-items:center; gap:8px; list-style:none; margin:0; padding:0;
+    font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--muted)}
+  .crumbs a{color:var(--muted); text-decoration:none; padding:6px 2px}
+  .crumbs a:hover{color:var(--accent); text-decoration:underline; text-underline-offset:3px}
+  .crumbs li[aria-current]{color:var(--ink)}
+  .crumbs .sep{color:var(--accent)}
+  body[data-view="404"] #page-404{display:block}
+  .page h1:focus{outline:none}
 </style>
 </head>
 <body data-view="home">
+<a class="skip-link" href="#top">Skip to content</a>
 <div id="scrollProgress" aria-hidden="true"></div>
 
 <header>
@@ -1090,21 +1127,21 @@
     <div class="wrap topbar-in">
       <span class="topbar-dot" aria-hidden="true"></span>
       <p><strong>Sora-Sink is here</strong><span class="topbar-sub"> — open models in Hinglish + English, free to download</span></p>
-      <a href="#/blog">Read the launch post <span aria-hidden="true">→</span></a>
+      <a href="/blog">Read the launch post <span aria-hidden="true">→</span></a>
     </div>
   </div>
   <div class="wrap nav">
-    <a class="brand" href="#top" aria-label="SoraionAI home">
+    <a class="brand" href="/" aria-label="SoraionAI home">
       <svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect class="logo-plate" width="100" height="100" rx="22"/><rect class="box b1" x="14" y="14" width="32" height="32" rx="8"/><rect class="box b2 outline" x="54" y="14" width="32" height="32" rx="16"/><rect class="box b3 outline" x="14" y="54" width="32" height="32" rx="16"/><rect class="box b4 accent" x="54" y="54" width="32" height="32" rx="8"/></svg>
       <span class="wordmark">Soraion<span class="ai">AI</span></span>
     </a>
     <nav class="links" id="mainNav" aria-label="Main">
-      <a class="home-link" href="#top" data-nav="home">Home</a>
-      <a href="#/models" data-nav="models">Models</a>
-      <a href="#/docs" data-nav="docs">Docs</a>
-      <a href="#/blog" data-nav="blog">Blog</a>
-      <a href="#/about" data-nav="about">About</a>
-      <a href="#/contact" data-nav="contact">Contact</a>
+      <a class="home-link" href="/" data-nav="home">Home</a>
+      <a href="/models" data-nav="models">Models</a>
+      <a href="/docs" data-nav="docs">Docs</a>
+      <a href="/blog" data-nav="blog">Blog</a>
+      <a href="/about" data-nav="about">About</a>
+      <a href="/contact" data-nav="contact">Contact</a>
       <span class="menu-divider" aria-hidden="true"></span>
       <a class="mobile-only" href="https://github.com/Bhaveshkori" target="_blank" rel="noopener">GitHub ↗</a>
       <a class="mobile-only" href="https://huggingface.co/bhavesh122" target="_blank" rel="noopener">Hugging Face ↗</a>
@@ -1132,13 +1169,13 @@
   </div>
 </header>
 
-<main id="top">
+<main id="top" tabindex="-1">
 
   <!-- HERO -->
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <a class="hero-badge" href="#/blog"><span class="badge-dot" aria-hidden="true"></span> Open models · Introducing Sora-Sink <span class="badge-arrow" aria-hidden="true">→</span></a>
+        <a class="hero-badge" href="/blog"><span class="badge-dot" aria-hidden="true"></span> Open models · Introducing Sora-Sink <span class="badge-arrow" aria-hidden="true">→</span></a>
         <h1>AI that speaks <em>your language.</em></h1>
         <p class="lede"><strong>Sora-Sink</strong> is the first open model family from SoraionAI — built for the way India actually talks, in <strong>Hinglish and English</strong>. Download the weights, run them on your own machine, and build on top. No API key. No waiting room.</p>
         <div class="cta-row">
@@ -1209,7 +1246,7 @@
         <div class="dl">
           <div class="size">397<small> MB</small></div>
           <a class="btn primary" href="https://huggingface.co/bhavesh122/Sora-Sink-Identity-GGUF" target="_blank" rel="noopener">Download ↗</a>
-          <a class="btn ghost" href="#/docs">Read the docs</a>
+          <a class="btn ghost" href="/docs">Read the docs</a>
         </div>
       </article>
 
@@ -1235,7 +1272,7 @@
         <div class="dl">
           <div class="size">5.03<small> GB</small></div>
           <a class="btn primary" href="https://huggingface.co/bhavesh122/Soraion-AI-8B-GGUF" target="_blank" rel="noopener">Download ↗</a>
-          <a class="btn ghost" href="#/docs">Read the docs</a>
+          <a class="btn ghost" href="/docs">Read the docs</a>
         </div>
       </article>
 
@@ -1260,7 +1297,7 @@
         <div class="dl">
           <div class="size">API</div>
           <a class="btn primary" href="#build">Build with it</a>
-          <a class="btn ghost" href="#/docs">API docs</a>
+          <a class="btn ghost" href="/docs">API docs</a>
         </div>
       </article>
     </div>
@@ -1505,11 +1542,11 @@ reply = client.chat.completions.create(
         </details>
         <details>
           <summary>Can I run it on my own computer?<span class="plus" aria-hidden="true">+</span></summary>
-          <p class="a">That is the point. The weights ship as <strong>GGUF Q4_K_M</strong> files (397 MB and 5.03 GB) that run with llama.cpp and compatible tools on a normal laptop. Step-by-step instructions are in the <a href="#/docs">docs</a>.</p>
+          <p class="a">That is the point. The weights ship as <strong>GGUF Q4_K_M</strong> files (397 MB and 5.03 GB) that run with llama.cpp and compatible tools on a normal laptop. Step-by-step instructions are in the <a href="/docs">docs</a>.</p>
         </details>
         <details>
           <summary>What licence is it under?<span class="plus" aria-hidden="true">+</span></summary>
-          <p class="a">Sora-Sink is fine-tuned on <strong>Qwen3</strong>, released under the <strong>Apache 2.0</strong> licence. You can use, modify and build on the models — keep the licence and credit notices. Details on the <a href="#/license">licence page</a>.</p>
+          <p class="a">Sora-Sink is fine-tuned on <strong>Qwen3</strong>, released under the <strong>Apache 2.0</strong> licence. You can use, modify and build on the models — keep the licence and credit notices. Details on the <a href="/license">licence page</a>.</p>
         </details>
         <details>
           <summary>Was Sora-Sink trained from scratch?<span class="plus" aria-hidden="true">+</span></summary>
@@ -1557,6 +1594,7 @@ reply = client.chat.completions.create(
   <!-- ABOUT PAGE -->
   <section class="page" id="page-about">
     <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li class="sep" aria-hidden="true">/</li><li aria-current="page">About</li></ol></nav>
       <p class="kicker">About SoraionAI</p>
       <h1>AI that speaks <em>your language.</em></h1>
       <p class="lede">SoraionAI is an independent AI project from <strong>Ahmedabad, India</strong>, building open models for the way India actually talks — <strong>Hinglish and English</strong>, mixed the way real conversation mixes them. Our home on the web is <strong>soraionai.in</strong>.</p>
@@ -1578,8 +1616,8 @@ reply = client.chat.completions.create(
         </ul>
       </div>
       <div class="cta-row">
-        <a class="btn primary" href="#/models">See the models</a>
-        <a class="btn ghost" href="#/blog">Read the launch post</a>
+        <a class="btn primary" href="/models">See the models</a>
+        <a class="btn ghost" href="/blog">Read the launch post</a>
       </div>
     </div>
   </section>
@@ -1587,6 +1625,7 @@ reply = client.chat.completions.create(
   <!-- MODELS PAGE -->
   <section class="page" id="page-models">
     <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li class="sep" aria-hidden="true">/</li><li aria-current="page">Models</li></ol></nav>
       <p class="kicker">Models</p>
       <h1>Open models, <em>ready to download.</em></h1>
       <p class="lede">Three pieces, one name. The weights are public on Hugging Face in standard <strong>GGUF</strong> format — download them, run them locally, build on top.</p>
@@ -1627,16 +1666,17 @@ reply = client.chat.completions.create(
             <span class="spec">Model <b>sora-sink</b></span>
             <span class="spec"><b>POST</b> /v1/chat/completions</span>
           </div>
-          <a class="btn ghost" href="#/docs">Read the docs</a>
+          <a class="btn ghost" href="/docs">Read the docs</a>
         </article>
       </div>
-      <div class="note-box"><strong>Built on Qwen3 (Apache 2.0).</strong> Sora-Sink is fine-tuned on open Qwen3 weights — not trained from scratch. See the <a href="#/license">licence page</a> for what that means for using the models.</div>
+      <div class="note-box"><strong>Built on Qwen3 (Apache 2.0).</strong> Sora-Sink is fine-tuned on open Qwen3 weights — not trained from scratch. See the <a href="/license">licence page</a> for what that means for using the models.</div>
     </div>
   </section>
 
   <!-- DOCS PAGE -->
   <section class="page" id="page-docs">
     <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li class="sep" aria-hidden="true">/</li><li aria-current="page">Docs</li></ol></nav>
       <p class="kicker">Docs</p>
       <h1>Run Sora-Sink <em>on your machine.</em></h1>
       <p class="lede">The weights are standard GGUF files. Run them with <strong>llama.cpp</strong> or <strong>Ollama</strong>, or put the router in front and talk to one OpenAI-compatible endpoint.</p>
@@ -1703,6 +1743,7 @@ reply = client.chat.completions.create(
   <!-- BLOG PAGE -->
   <section class="page" id="page-blog">
     <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li class="sep" aria-hidden="true">/</li><li aria-current="page">Blog</li></ol></nav>
       <p class="kicker">Blog · Launch announcement</p>
       <h1>Introducing <em>Sora-Sink.</em></h1>
       <p class="meta-line"><span>December 2026</span><span class="dot"></span><span>Bhavesh Jugesh Kori, Founder</span><span class="dot"></span><span>soraionai.in</span></p>
@@ -1719,7 +1760,7 @@ reply = client.chat.completions.create(
       </div>
       <div class="cta-row">
         <a class="btn primary" href="https://huggingface.co/bhavesh122/Sora-Sink-Identity-GGUF" target="_blank" rel="noopener">Download Sora-Sink ↗</a>
-        <a class="btn ghost" href="#/docs">Read the docs</a>
+        <a class="btn ghost" href="/docs">Read the docs</a>
       </div>
     </div>
   </section>
@@ -1727,6 +1768,7 @@ reply = client.chat.completions.create(
   <!-- CONTACT PAGE -->
   <section class="page" id="page-contact">
     <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li class="sep" aria-hidden="true">/</li><li aria-current="page">Contact</li></ol></nav>
       <p class="kicker">Contact</p>
       <h1>Say <em>hello.</em></h1>
       <p class="lede">Questions about Sora-Sink, something you built with it, or an idea for SoraionAI — reach us through any of these.</p>
@@ -1769,6 +1811,7 @@ reply = client.chat.completions.create(
   <!-- PRIVACY PAGE -->
   <section class="page" id="page-privacy">
     <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li class="sep" aria-hidden="true">/</li><li aria-current="page">Privacy Policy</li></ol></nav>
       <p class="kicker">Privacy Policy</p>
       <h1>Privacy, <em>plainly stated.</em></h1>
       <p class="meta-line"><span>SoraionAI · soraionai.in</span><span class="dot"></span><span>Last updated December 2026</span></p>
@@ -1789,7 +1832,7 @@ reply = client.chat.completions.create(
         <h2>Changes</h2>
         <p>If this policy changes — for example, if we launch a hosted chat service — we will update this page and the date above before the change takes effect.</p>
         <h2>Contact</h2>
-        <p>Questions about privacy: reach us via the <a href="#/contact">contact page</a>.</p>
+        <p>Questions about privacy: reach us via the <a href="/contact">contact page</a>.</p>
       </div>
     </div>
   </section>
@@ -1797,6 +1840,7 @@ reply = client.chat.completions.create(
   <!-- TERMS PAGE -->
   <section class="page" id="page-terms">
     <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li class="sep" aria-hidden="true">/</li><li aria-current="page">Terms of Use</li></ol></nav>
       <p class="kicker">Terms of Use</p>
       <h1>Terms of <em>use.</em></h1>
       <p class="meta-line"><span>SoraionAI · soraionai.in</span><span class="dot"></span><span>Last updated December 2026</span></p>
@@ -1805,7 +1849,7 @@ reply = client.chat.completions.create(
         <p>By using soraionai.in you agree to these terms. The site is provided for information about SoraionAI and the Sora-Sink models, “as is”, without warranties of any kind.</p>
         <h2>The models</h2>
         <ul>
-          <li>Sora-Sink weights are provided under the terms on our <a href="#/license">licence page</a>, including the Apache 2.0 licence covering the Qwen3 base model.</li>
+          <li>Sora-Sink weights are provided under the terms on our <a href="/license">licence page</a>, including the Apache 2.0 licence covering the Qwen3 base model.</li>
           <li>You are responsible for how you use the models and for checking their output. Like all language models, Sora-Sink can be wrong — do not rely on it for medical, legal, financial, or safety-critical decisions.</li>
           <li>Do not use Sora-Sink to break the law, harm others, or generate content that infringes someone else's rights.</li>
         </ul>
@@ -1824,6 +1868,7 @@ reply = client.chat.completions.create(
   <!-- LICENSE PAGE -->
   <section class="page" id="page-license">
     <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li class="sep" aria-hidden="true">/</li><li aria-current="page">Licence</li></ol></nav>
       <p class="kicker">Licence</p>
       <h1>Open weights, <em>open licence.</em></h1>
       <p class="lede">Sora-Sink is built on open work and released back as open work. Here is exactly what covers what.</p>
@@ -1856,7 +1901,7 @@ reply = client.chat.completions.create(
       </div>
       <div class="strip-actions">
         <a class="btn primary" href="https://huggingface.co/bhavesh122/Sora-Sink-Identity-GGUF" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 21h16"/></svg> Get the models</a>
-        <a class="btn ghost" href="#/docs">Read the docs</a>
+        <a class="btn ghost" href="/docs">Read the docs</a>
       </div>
     </div>
   </section>
@@ -1865,7 +1910,7 @@ reply = client.chat.completions.create(
   <div class="wrap">
     <div class="foot-cols">
       <div class="foot-col foot-brand">
-        <a class="brand" href="#top" aria-label="SoraionAI home">
+        <a class="brand" href="/" aria-label="SoraionAI home">
           <svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect class="logo-plate" width="100" height="100" rx="22"/><rect class="box b1" x="14" y="14" width="32" height="32" rx="8"/><rect class="box b2 outline" x="54" y="14" width="32" height="32" rx="16"/><rect class="box b3 outline" x="14" y="54" width="32" height="32" rx="16"/><rect class="box b4 accent" x="54" y="54" width="32" height="32" rx="8"/></svg>
           <span class="wordmark">Soraion<span class="ai">AI</span></span>
         </a>
@@ -1881,24 +1926,24 @@ reply = client.chat.completions.create(
         </div>
       </div>
       <nav class="foot-col" aria-label="Product">
-        <h4>Product</h4>
-        <a href="#/models">Models</a>
-        <a href="#/docs">Docs / API</a>
-        <a href="#how">How it works</a>
+        <p class="foot-h">Product</p>
+        <a href="/models">Models</a>
+        <a href="/docs">Docs / API</a>
+        <a href="/#how">How it works</a>
         <a href="https://huggingface.co/bhavesh122/Sora-Sink-Identity-GGUF" target="_blank" rel="noopener">Hugging Face ↗</a>
       </nav>
       <nav class="foot-col" aria-label="Company">
-        <h4>Company</h4>
-        <a href="#/about">About</a>
-        <a href="#/blog">Blog</a>
-        <a href="#/contact">Contact</a>
+        <p class="foot-h">Company</p>
+        <a href="/about">About</a>
+        <a href="/blog">Blog</a>
+        <a href="/contact">Contact</a>
         <a href="https://github.com/Bhaveshkori" target="_blank" rel="noopener">GitHub ↗</a>
       </nav>
       <nav class="foot-col" aria-label="Legal">
-        <h4>Legal</h4>
-        <a href="#/privacy">Privacy Policy</a>
-        <a href="#/terms">Terms of Use</a>
-        <a href="#/license">Licence</a>
+        <p class="foot-h">Legal</p>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Use</a>
+        <a href="/license">Licence</a>
       </nav>
     </div>
     <div class="credit">
@@ -2059,7 +2104,7 @@ reply = client.chat.completions.create(
     });
   });
   var copyBtn = document.getElementById("copyBtn");
-  copyBtn.addEventListener("click", function(){
+  if (copyBtn) copyBtn.addEventListener("click", function(){
     var active = document.querySelector(".code-pane.active pre");
     var text = active ? active.innerText : "";
     function done(){ copyBtn.textContent = "Copied"; setTimeout(function(){ copyBtn.textContent = "Copy"; }, 1600); }
@@ -2199,7 +2244,11 @@ reply = client.chat.completions.create(
     syncBackTop();
   }
 
-  /* hash router: #/about, #/models, ... are pages; #models/#how/#build stay home anchors */
+  /* clean-URL router: /models /docs /about /blog /contact /privacy
+     /terms /license are real pages (own HTML entry files on the live
+     site, so Google can rank and sitelink them). When the target view
+     already exists in this document we switch in place; otherwise the
+     browser does a normal navigation. Legacy #/models links still work. */
   var pageTitles = {
     home: "SoraionAI — Sora-Sink | Open Hinglish + English AI Models",
     about: "About SoraionAI — AI That Speaks Your Language",
@@ -2211,8 +2260,6 @@ reply = client.chat.completions.create(
     terms: "Terms of Use — SoraionAI",
     license: "Licence — Sora-Sink Open Weights (Apache 2.0) | SoraionAI"
   };
-  /* per-view SEO: description + social tags follow the hash page;
-     canonical stays on the root URL (search engines ignore fragments) */
   var pageMeta = {
     home: "SoraionAI builds Sora-Sink, open AI models that speak Hinglish and English. Download the free GGUF weights on Hugging Face and run them on your own machine — no API key.",
     about: "SoraionAI is an independent AI project from Ahmedabad, India, founded by Bhavesh Jugesh Kori, building open Hinglish and English models. AI, aapki bhasha mein.",
@@ -2224,13 +2271,21 @@ reply = client.chat.completions.create(
     terms: "Terms of use for soraionai.in and the Sora-Sink open models from SoraionAI.",
     license: "Sora-Sink licence: fine-tuned on Qwen3 under Apache 2.0. Download, run, modify and build on the open weights — keep the licence and credit notices."
   };
+  var isRealDomain = /(^|\.)soraionai\.in$/.test(window.location.hostname);
+  function pageUrl(view){
+    return "https://www.soraionai.in/" + (view === "home" ? "" : view);
+  }
+  function viewFromPath(path){
+    var m = path.match(/\/(models|docs|blog|about|contact|privacy|terms|license)(?:\/index\.html)?\/?$/);
+    return m ? m[1] : null;
+  }
   function setMeta(selector, value){
     var el = document.querySelector(selector);
     if (el) el.setAttribute("content", value);
   }
   function updateSeo(view){
-    var title = pageTitles[view], desc = pageMeta[view];
-    var url = "https://www.soraionai.in/" + (view === "home" ? "" : "#/" + view);
+    if (!pageTitles[view]) return;
+    var title = pageTitles[view], desc = pageMeta[view], url = pageUrl(view);
     document.title = title;
     setMeta('meta[name="description"]', desc);
     setMeta('meta[property="og:title"]', title);
@@ -2239,16 +2294,10 @@ reply = client.chat.completions.create(
     setMeta('meta[property="og:type"]', view === "blog" ? "article" : "website");
     setMeta('meta[name="twitter:title"]', title);
     setMeta('meta[name="twitter:description"]', desc);
+    var canon = document.querySelector('link[rel="canonical"]');
+    if (canon) canon.setAttribute("href", url);
   }
-  function route(){
-    var hash = window.location.hash || "";
-    var view = "home", anchor = null;
-    if (hash.indexOf("#/") === 0) {
-      var name = hash.slice(2).split("/")[0];
-      if (pageTitles[name] && name !== "home") view = name;
-    } else if (hash.length > 1) {
-      anchor = hash.slice(1);
-    }
+  function applyView(view, anchor, focusHeading){
     var changed = document.body.getAttribute("data-view") !== view;
     document.body.setAttribute("data-view", view);
     updateSeo(view);
@@ -2259,14 +2308,17 @@ reply = client.chat.completions.create(
       else a.removeAttribute("aria-current");
     });
     closeMenu();
-    if (view !== "home") {
+    if (view !== "home" && pageTitles[view]) {
       window.scrollTo(0, 0);
-      /* re-trigger the page entrance animation */
       var page = document.getElementById("page-" + view);
-      if (page && !reducedMotion) {
+      if (page && changed && !reducedMotion) {
         page.style.animation = "none";
         void page.offsetWidth;
         page.style.animation = "";
+      }
+      if (page && focusHeading) {
+        var h1 = page.querySelector("h1");
+        if (h1) { h1.setAttribute("tabindex", "-1"); h1.focus({ preventScroll: true }); }
       }
     } else if (anchor && anchor !== "top") {
       var target = document.getElementById(anchor);
@@ -2276,8 +2328,58 @@ reply = client.chat.completions.create(
     }
     updateScroll();
   }
-  window.addEventListener("hashchange", route);
-  route();
+  function navigate(view, anchor){
+    if (isRealDomain) {
+      var path = view === "home" ? "/" : "/" + view;
+      if (anchor && anchor !== "top") path += "#" + anchor;
+      try { window.history.pushState({ view: view }, "", path); } catch (e) {}
+    }
+    applyView(view, anchor, true);
+  }
+  function routeFromLocation(){
+    var hash = window.location.hash || "";
+    if (hash.indexOf("#/") === 0) {
+      var name = hash.slice(2).split("/")[0];
+      if (pageTitles[name] && name !== "home") {
+        if (isRealDomain) {
+          try { window.history.replaceState({ view: name }, "", "/" + name); } catch (e) {}
+        }
+        applyView(name, null, false);
+        return;
+      }
+    }
+    var view = viewFromPath(window.location.pathname);
+    if (!view) {
+      var preset = document.body.getAttribute("data-view");
+      view = (preset && (pageTitles[preset] || preset === "404")) ? preset : "home";
+    }
+    var anchor = hash.length > 1 ? hash.slice(1) : null;
+    applyView(view, view === "home" ? anchor : null, false);
+  }
+  document.addEventListener("click", function(e){
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey ||
+        e.shiftKey || e.altKey || !e.target.closest) return;
+    var a = e.target.closest("a");
+    if (!a || a.target === "_blank") return;
+    var href = a.getAttribute("href");
+    if (!href || href.charAt(0) !== "/") return;
+    var url;
+    try { url = new URL(href, "https://www.soraionai.in"); } catch (err) { return; }
+    var view = viewFromPath(url.pathname);
+    if (!view && url.pathname !== "/") return;
+    if (!view) view = "home";
+    var exists = view === "home"
+      ? !!document.querySelector(".hero")
+      : !!document.getElementById("page-" + view);
+    if (!exists && view !== document.body.getAttribute("data-view")) return;
+    e.preventDefault();
+    navigate(view, url.hash ? url.hash.slice(1) : null);
+  });
+  window.addEventListener("popstate", routeFromLocation);
+  window.addEventListener("hashchange", function(){
+    if ((window.location.hash || "").indexOf("#/") === 0) routeFromLocation();
+  });
+  routeFromLocation();
 
 })();
 </script>
