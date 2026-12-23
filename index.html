@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
 <title>SoraionAI — Sora-Sink | Open Hinglish + English AI Models</title>
-<meta name="description" content="SoraionAI builds Sora-Sink, open AI models that speak Hinglish and English. Download the free GGUF weights on Hugging Face and run them on your own machine — no API key." />
-<meta name="keywords" content="SoraionAI, Sora-Sink, Hinglish AI, Hinglish AI model, open AI models India, free AI model download, GGUF model, run AI locally, Qwen3 fine-tune, Indian AI startup, soraionai.in" />
+<meta name="description" content="SoraionAI builds open AI models that speak Hinglish and English — Sora-Sink, plus new Sora-Forge-Mini for coding and Sora-Polaris-Mini for career roadmaps. Free downloads on Hugging Face, no API key." />
+<meta name="keywords" content="SoraionAI, Sora-Sink, Sora-Forge-Mini, Sora-Polaris-Mini, coding AI model, career roadmap AI, Hinglish AI, Hinglish AI model, open AI models India, free AI model download, GGUF model, run AI locally, Qwen3 fine-tune, Indian AI startup, soraionai.in" />
 <meta name="application-name" content="SoraionAI" />
 <meta name="apple-mobile-web-app-title" content="SoraionAI" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -124,6 +124,36 @@
       ]
     },
     {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.soraionai.in/#sora-forge-mini",
+      "name": "Sora-Forge-Mini",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "url": "https://www.soraionai.in/models",
+      "downloadUrl": "https://huggingface.co/SoraionAI/Sora-Forge-Mini",
+      "description": "Sora-Forge-Mini is the coding specialist from SoraionAI — a small, quick open model for everyday programming help, explaining and fixing code in Hinglish and English. Free download on Hugging Face.",
+      "inLanguage": ["en-IN", "hi-IN"],
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "author": { "@id": "https://www.soraionai.in/#organization" },
+      "publisher": { "@id": "https://www.soraionai.in/#organization" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.soraionai.in/#sora-polaris-mini",
+      "name": "Sora-Polaris-Mini",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "url": "https://www.soraionai.in/models",
+      "downloadUrl": "https://huggingface.co/SoraionAI/Sora-Polaris-Mini",
+      "description": "Sora-Polaris-Mini is the career roadmap model from SoraionAI — it maps step-by-step learning and career plans for students and freshers in Hinglish and English. Free download on Hugging Face.",
+      "inLanguage": ["en-IN", "hi-IN"],
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "author": { "@id": "https://www.soraionai.in/#organization" },
+      "publisher": { "@id": "https://www.soraionai.in/#organization" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock" }
+    },
+    {
       "@type": "FAQPage",
       "@id": "https://www.soraionai.in/#faq",
       "mainEntity": [
@@ -180,7 +210,7 @@
         "@id": "https://www.soraionai.in/#organization"
       },
       "primaryImageOfPage": "https://www.soraionai.in/assets/og-image.png",
-      "dateModified": "2026-12-23"
+      "dateModified": "2026-12-24"
     },
     {
       "@type": "SiteNavigationElement",
@@ -1116,6 +1146,15 @@
   .crumbs .sep{color:var(--accent)}
   body[data-view="404"] #page-404{display:block}
   .page h1:focus{outline:none}
+  .new-badge{display:inline-flex; align-items:center; vertical-align:2px; margin-left:10px;
+    font-family:"IBM Plex Mono",monospace; font-size:11px; font-weight:500; letter-spacing:.1em;
+    text-transform:uppercase; color:var(--accent-ink); background:var(--accent);
+    border-radius:999px; padding:3px 10px 4px}
+  .card .role .new-badge{margin-left:8px}
+  .post-sep{border:0; border-top:1px solid var(--line); margin:72px 0 56px; max-width:52em}
+  .page h2.post-title{font-size:clamp(34px,5vw,54px); max-width:15em}
+  .page h2.post-title em{font-style:italic; color:var(--accent)}
+  @media (max-width:640px){ .post-sep{margin:52px 0 44px} }
 </style>
 </head>
 <body data-view="home">
@@ -1126,8 +1165,8 @@
   <div class="topbar">
     <div class="wrap topbar-in">
       <span class="topbar-dot" aria-hidden="true"></span>
-      <p><strong>Sora-Sink is here</strong><span class="topbar-sub"> — open models in Hinglish + English, free to download</span></p>
-      <a href="/blog">Read the launch post <span aria-hidden="true">→</span></a>
+      <p><strong>Two new Mini models are here</strong><span class="topbar-sub"> — Sora-Forge-Mini for coding, Sora-Polaris-Mini for career roadmaps</span></p>
+      <a href="/blog">Read the announcement <span aria-hidden="true">→</span></a>
     </div>
   </div>
   <div class="wrap nav">
@@ -1175,7 +1214,7 @@
   <div class="hero">
     <div class="wrap hero-grid">
       <div>
-        <a class="hero-badge" href="/blog"><span class="badge-dot" aria-hidden="true"></span> Open models · Introducing Sora-Sink <span class="badge-arrow" aria-hidden="true">→</span></a>
+        <a class="hero-badge" href="/blog"><span class="badge-dot" aria-hidden="true"></span> New · Sora-Forge-Mini &amp; Sora-Polaris-Mini are live <span class="badge-arrow" aria-hidden="true">→</span></a>
         <h1>AI that speaks <em>your language.</em></h1>
         <p class="lede"><strong>Sora-Sink</strong> is the first open model family from SoraionAI — built for the way India actually talks, in <strong>Hinglish and English</strong>. Download the weights, run them on your own machine, and build on top. No API key. No waiting room.</p>
         <div class="cta-row">
@@ -1278,6 +1317,58 @@
 
       <article class="model reveal">
         <div class="idx">03</div>
+        <div>
+          <p class="role">Coding<span class="new-badge">New</span></p>
+          <h3>Sora-Forge-Mini</h3>
+          <p class="desc">The coding specialist in the family — small, quick, and made for everyday programming help: writing functions, fixing errors, and explaining code in Hinglish or English, whichever you think in.</p>
+          <div class="specs">
+            <span class="spec"><b>Coding</b> specialist</span>
+            <span class="spec">Hinglish + English</span>
+            <span class="spec"><b>Free</b> download</span>
+            <span class="spec">Mini family</span>
+          </div>
+          <dl class="spec-table">
+            <div><dt>Job</dt><dd>Code help, debugging, explanations</dd></div>
+            <div><dt>Best for</dt><dd>Students and everyday programmers</dd></div>
+            <div><dt>Download</dt><dd>Free on Hugging Face</dd></div>
+            <div><dt>Licence</dt><dd>Apache 2.0 (base: Qwen2.5-Coder)</dd></div>
+          </dl>
+        </div>
+        <div class="dl">
+          <div class="size">Mini</div>
+          <a class="btn primary" href="https://huggingface.co/SoraionAI/Sora-Forge-Mini" target="_blank" rel="noopener">Download ↗</a>
+          <a class="btn ghost" href="/blog">Launch post</a>
+        </div>
+      </article>
+
+      <article class="model reveal">
+        <div class="idx">04</div>
+        <div>
+          <p class="role">Career roadmap<span class="new-badge">New</span></p>
+          <h3>Sora-Polaris-Mini</h3>
+          <p class="desc">Your career compass. Tell it where you are — student, fresher, or switching fields — and it maps a step-by-step roadmap: which skills to learn, in what order, and what to do next, in Hinglish or English.</p>
+          <div class="specs">
+            <span class="spec"><b>Career</b> roadmaps</span>
+            <span class="spec">Hinglish + English</span>
+            <span class="spec"><b>Free</b> download</span>
+            <span class="spec">Mini family</span>
+          </div>
+          <dl class="spec-table">
+            <div><dt>Job</dt><dd>Step-by-step career and learning plans</dd></div>
+            <div><dt>Best for</dt><dd>Students, freshers, career switchers</dd></div>
+            <div><dt>Download</dt><dd>Free on Hugging Face</dd></div>
+            <div><dt>Licence</dt><dd>Apache 2.0 (base: Qwen3)</dd></div>
+          </dl>
+        </div>
+        <div class="dl">
+          <div class="size">Mini</div>
+          <a class="btn primary" href="https://huggingface.co/SoraionAI/Sora-Polaris-Mini" target="_blank" rel="noopener">Download ↗</a>
+          <a class="btn ghost" href="/blog">Launch post</a>
+        </div>
+      </article>
+
+      <article class="model reveal">
+        <div class="idx">05</div>
         <div>
           <p class="role">Routing</p>
           <h3>Sora-Sink Router</h3>
@@ -1628,7 +1719,7 @@ reply = client.chat.completions.create(
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li class="sep" aria-hidden="true">/</li><li aria-current="page">Models</li></ol></nav>
       <p class="kicker">Models</p>
       <h1>Open models, <em>ready to download.</em></h1>
-      <p class="lede">Three pieces, one name. The weights are public on Hugging Face in standard <strong>GGUF</strong> format — download them, run them locally, build on top.</p>
+      <p class="lede">The family is growing. Alongside <strong>Sora-Sink</strong>, two new <strong>Mini</strong> specialists have joined — one for coding, one for career roadmaps. Every model is a free download on Hugging Face: run them locally, build on top.</p>
       <div class="cards">
         <article class="card">
           <p class="role">01 · Identity</p>
@@ -1657,7 +1748,33 @@ reply = client.chat.completions.create(
           <a class="btn primary" href="https://huggingface.co/SoraionAI/Sora-sink-8B" target="_blank" rel="noopener">Download on Hugging Face ↗</a>
         </article>
         <article class="card">
-          <p class="role">03 · Routing</p>
+          <p class="role">03 · Coding<span class="new-badge">New</span></p>
+          <h3>Sora-Forge-Mini</h3>
+          <div class="size">Mini</div>
+          <p>The coding specialist in the family — small, quick, and made for everyday programming help: writing functions, fixing errors, and explaining code in Hinglish or English.</p>
+          <div class="specs">
+            <span class="spec"><b>Coding</b> specialist</span>
+            <span class="spec">Hinglish + English</span>
+            <span class="spec"><b>Free</b> download</span>
+            <span class="spec">Mini family</span>
+          </div>
+          <a class="btn primary" href="https://huggingface.co/SoraionAI/Sora-Forge-Mini" target="_blank" rel="noopener">Download on Hugging Face ↗</a>
+        </article>
+        <article class="card">
+          <p class="role">04 · Career roadmap<span class="new-badge">New</span></p>
+          <h3>Sora-Polaris-Mini</h3>
+          <div class="size">Mini</div>
+          <p>Your career compass. Tell it where you are — student, fresher, or switching fields — and it maps a step-by-step roadmap of skills to learn and what to do next, in Hinglish or English.</p>
+          <div class="specs">
+            <span class="spec"><b>Career</b> roadmaps</span>
+            <span class="spec">Hinglish + English</span>
+            <span class="spec"><b>Free</b> download</span>
+            <span class="spec">Mini family</span>
+          </div>
+          <a class="btn primary" href="https://huggingface.co/SoraionAI/Sora-Polaris-Mini" target="_blank" rel="noopener">Download on Hugging Face ↗</a>
+        </article>
+        <article class="card">
+          <p class="role">05 · Routing</p>
           <h3>Sora-Sink Router</h3>
           <div class="size">API</div>
           <p>The traffic controller between the two models. It reads each question, sends identity questions to the 0.6B and everything else to the 8B, and exposes both behind one OpenAI-compatible API.</p>
@@ -1669,7 +1786,7 @@ reply = client.chat.completions.create(
           <a class="btn ghost" href="/docs">Read the docs</a>
         </article>
       </div>
-      <div class="note-box"><strong>Built on Qwen3 (Apache 2.0).</strong> Sora-Sink is fine-tuned on open Qwen3 weights — not trained from scratch. See the <a href="/license">licence page</a> for what that means for using the models.</div>
+      <div class="note-box"><strong>Built on open Qwen weights (Apache 2.0).</strong> Our models are fine-tuned on open Qwen weights — not trained from scratch. See the <a href="/license">licence page</a> for what that means for using the models.</div>
     </div>
   </section>
 
@@ -1744,8 +1861,29 @@ reply = client.chat.completions.create(
   <section class="page" id="page-blog">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li class="sep" aria-hidden="true">/</li><li aria-current="page">Blog</li></ol></nav>
-      <p class="kicker">Blog · Launch announcement</p>
-      <h1>Introducing <em>Sora-Sink.</em></h1>
+      <p class="kicker">Blog · New models</p>
+      <h1>Meet the Minis: <em>Sora-Forge-Mini</em> &amp; <em>Sora-Polaris-Mini.</em></h1>
+      <p class="meta-line"><span>24 December 2026</span><span class="dot"></span><span>Bhavesh Jugesh Kori, Founder</span><span class="dot"></span><span>soraionai.in</span></p>
+      <div class="prose">
+        <p>The SoraionAI family just grew. Today we are releasing two new <strong>Mini</strong> models — small, quick specialists that each do one job well, in <strong>Hinglish and English</strong>, free to download on Hugging Face.</p>
+        <h2>Sora-Forge-Mini — the coding specialist</h2>
+        <p><strong>Sora-Forge-Mini</strong> is made for everyday programming help: writing functions, fixing errors, and explaining code step by step. Ask in Hinglish — “yeh error kyun aa raha hai?” — and get the answer in the same language you think in. It is built for students and everyday programmers who want a coding companion that is small enough to run on their own machine.</p>
+        <h2>Sora-Polaris-Mini — your career compass</h2>
+        <p><strong>Sora-Polaris-Mini</strong> maps career roadmaps. Tell it where you are — a student choosing a direction, a fresher hunting for a first job, or someone switching fields — and it lays out a step-by-step plan: which skills to learn, in what order, and what to do next. No generic gyaan, just a clear path in Hinglish or English.</p>
+        <h2>Why Mini?</h2>
+        <p>Big models get the headlines, but small models get used. The Mini family is our answer: focused specialists that download fast, run locally, and cost nothing — no API key, no waiting room. And as always, honest credit: both models are <strong>fine-tuned on open Qwen weights</strong> under the Apache 2.0 licence, not trained from scratch.</p>
+        <h2>What's next</h2>
+        <p>Forge-Mini and Polaris-Mini are the first members of the Mini family — more specialists are on the way. Download both, try them on your own machine, and tell us what you build. That is the whole point.</p>
+        <p><strong>AI, aapki bhasha mein.</strong></p>
+      </div>
+      <div class="cta-row">
+        <a class="btn primary" href="https://huggingface.co/SoraionAI/Sora-Forge-Mini" target="_blank" rel="noopener">Download Sora-Forge-Mini ↗</a>
+        <a class="btn primary" href="https://huggingface.co/SoraionAI/Sora-Polaris-Mini" target="_blank" rel="noopener">Download Sora-Polaris-Mini ↗</a>
+        <a class="btn ghost" href="/models">See all models</a>
+      </div>
+      <hr class="post-sep" />
+      <p class="kicker">Earlier · Launch announcement</p>
+      <h2 class="post-title">Introducing <em>Sora-Sink.</em></h2>
       <p class="meta-line"><span>December 2026</span><span class="dot"></span><span>Bhavesh Jugesh Kori, Founder</span><span class="dot"></span><span>soraionai.in</span></p>
       <div class="prose">
         <p>Today we are releasing <strong>Sora-Sink</strong>, the first open model family from SoraionAI — built in Ahmedabad, India, for the way India actually talks.</p>
@@ -2252,9 +2390,9 @@ reply = client.chat.completions.create(
   var pageTitles = {
     home: "SoraionAI — Sora-Sink | Open Hinglish + English AI Models",
     about: "About SoraionAI — AI That Speaks Your Language",
-    models: "Sora-Sink Models — Free Hinglish AI Downloads | SoraionAI",
+    models: "Models — Sora-Sink, Sora-Forge-Mini & Sora-Polaris-Mini | SoraionAI",
     docs: "Sora-Sink Docs — Run the Models Locally | SoraionAI",
-    blog: "Introducing Sora-Sink — SoraionAI Blog",
+    blog: "Meet the Minis: Sora-Forge-Mini & Sora-Polaris-Mini — SoraionAI Blog",
     contact: "Contact SoraionAI — Instagram, X, Threads, Email",
     privacy: "Privacy Policy — SoraionAI",
     terms: "Terms of Use — SoraionAI",
@@ -2263,9 +2401,9 @@ reply = client.chat.completions.create(
   var pageMeta = {
     home: "SoraionAI builds Sora-Sink, open AI models that speak Hinglish and English. Download the free GGUF weights on Hugging Face and run them on your own machine — no API key.",
     about: "SoraionAI is an independent AI project from Ahmedabad, India, founded by Bhavesh Jugesh Kori, building open Hinglish and English models. AI, aapki bhasha mein.",
-    models: "Download Sora-Sink free: Identity 0.6B (397 MB) and Sora-Sink 8B (5.03 GB) GGUF weights on Hugging Face. Hinglish + English, runs locally, Apache 2.0.",
+    models: "Download SoraionAI models free on Hugging Face: Sora-Sink for Hinglish + English chat, Sora-Forge-Mini for coding, and Sora-Polaris-Mini for career roadmaps. Runs locally, Apache 2.0.",
     docs: "Run Sora-Sink on your machine with llama.cpp or Ollama, or use the router's OpenAI-compatible API. Step-by-step setup for the free Hinglish AI models.",
-    blog: "Introducing Sora-Sink, the first open model family from SoraionAI — a small identity model, a big work model, and a router, built for Hinglish and English.",
+    blog: "Meet the Minis: Sora-Forge-Mini, our coding specialist, and Sora-Polaris-Mini, our career roadmap model — two new free Hinglish + English models from SoraionAI, live on Hugging Face.",
     contact: "Contact SoraionAI: bhavesh@soraionai.in, Instagram, X and Threads @soraionai, GitHub and Hugging Face for the Sora-Sink models.",
     privacy: "SoraionAI privacy policy: no accounts, no forms, no ad trackers on soraionai.in. Sora-Sink runs on your machine — your prompts stay yours.",
     terms: "Terms of use for soraionai.in and the Sora-Sink open models from SoraionAI.",
