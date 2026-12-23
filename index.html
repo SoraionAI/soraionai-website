@@ -1,12 +1,153 @@
 <!doctype html>
-<html lang="en">
+<html lang="en-IN">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="SoraionAI (soraionai.in) — Sora-Sink open models that speak Hinglish and English. Download the weights on Hugging Face." />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231C1917'/%3E%3Crect x='14' y='14' width='32' height='32' rx='8' fill='%23FAF7F2'/%3E%3Crect x='54' y='14' width='32' height='32' rx='16' fill='none' stroke='%23FAF7F2' stroke-width='6'/%3E%3Crect x='14' y='54' width='32' height='32' rx='16' fill='none' stroke='%23FAF7F2' stroke-width='6'/%3E%3Crect x='54' y='54' width='32' height='32' rx='8' fill='%23E07856'/%3E%3C/svg%3E" />
-<title>SoraionAI — Introducing Sora-Sink</title>
+<title>SoraionAI — Sora-Sink | Open Hinglish + English AI Models</title>
+<meta name="description" content="SoraionAI builds Sora-Sink, open AI models that speak Hinglish and English. Download the free GGUF weights on Hugging Face and run them on your own machine — no API key." />
+<meta name="keywords" content="SoraionAI, Sora-Sink, Hinglish AI, Hinglish AI model, open AI models India, free AI model download, GGUF model, run AI locally, Qwen3 fine-tune, Indian AI startup, soraionai.in" />
+<meta name="author" content="Bhavesh Jugesh Kori, SoraionAI" />
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+<meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
+<link rel="canonical" href="https://www.soraionai.in/" />
+<link rel="alternate" hreflang="en-IN" href="https://www.soraionai.in/" />
+<link rel="alternate" hreflang="x-default" href="https://www.soraionai.in/" />
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#FAF7F2" />
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1C1917" />
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="SoraionAI" />
+<meta property="og:locale" content="en_IN" />
+<meta property="og:title" content="SoraionAI — Sora-Sink | Open Hinglish + English AI Models" />
+<meta property="og:description" content="AI that speaks your language. Sora-Sink is the first open model family from SoraionAI — Hinglish and English, free GGUF weights, runs on your own machine." />
+<meta property="og:url" content="https://www.soraionai.in/" />
+<meta property="og:image" content="https://www.soraionai.in/assets/og-image.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="SoraionAI — AI that speaks your language. Sora-Sink open models in Hinglish and English." />
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@soraionai" />
+<meta name="twitter:creator" content="@soraionai" />
+<meta name="twitter:title" content="SoraionAI — Sora-Sink | Open Hinglish + English AI Models" />
+<meta name="twitter:description" content="AI that speaks your language. Sora-Sink open models in Hinglish and English — free GGUF weights, run locally, no API key." />
+<meta name="twitter:image" content="https://www.soraionai.in/assets/og-image.png" />
+<meta name="twitter:image:alt" content="SoraionAI — AI that speaks your language. Sora-Sink open models in Hinglish and English." />
+<!-- Icons: Chaar Dabbe logo -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231C1917'/%3E%3Crect x='14' y='14' width='32' height='32' rx='8' fill='%23FAF7F2'/%3E%3Crect x='54' y='14' width='32' height='32' rx='16' fill='none' stroke='%23FAF7F2' stroke-width='6'/%3E%3Crect x='14' y='54' width='32' height='32' rx='16' fill='none' stroke='%23FAF7F2' stroke-width='6'/%3E%3Crect x='54' y='54' width='32' height='32' rx='8' fill='%23E07856'/%3E%3C/svg%3E" type="image/svg+xml" />
+<link rel="icon" href="data:image/png;base64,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" type="image/png" sizes="512x512" />
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAASvUlEQVR4nO3dy43cXJaF0VBDliQgLxooU8q2MqWA8kJAGqGJAI16EI3sbOUrgsH7OGevNa5furwkz0cyVdK3P79/XQDI81+rFwDAGgIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAINT31QvgHU9PP1YvAc73/Pxz9RL4f779+f1r9RqimfWEU4WFBGABQx/eJQaTCcAkhj7cRQwmEICxzH14kBKMIwBDmPtwOiU4nQCcydyHCZTgLAJwDqMfJpOBxwnAo4x+WEgGHiEAxxn9sAkZOEYAjjD6YUMycC8BuI/RD5uTgdsJwK2MfihEBm7hbwO9iekPtbhnb+EN4AsuIyjNq8AnvAF8xvSH6tzFn/AG8D4XDTTjVeAtbwDvMP2hH/f1WwLwN1cJdOXu/otPQP/HxQEhfA668gbwv0x/yOF+vxKAy8XVAHnc9RcBuLgOIJV7Pz0ArgBIFj4BogMQfu6BS/YcyA1A8lkHXoudBqEBiD3fwLsyZ0JiADLPNPC5wMkQF4DAcwzcKG0+ZAUg7ewC94qaEkEBiDqvwGE5syIlADlnFHhcyMSICEDIuQROlDA3+gcg4SwCI7SfHv0DAMC7mgegfcCBoXrPkM4B6H3mgDkaT5K2AWh8zoDJus6TtgEA4HM9A9A118AqLadKwwC0PE/Acv1mS8MAAHCLbgHol2hgH80mTKsANDs3wIY6zZlWAQDgdn0C0CnLwM7aTJs+AQDgLk0C0CbIQAk9Zk6TAABwrw4B6JFioJYGk6dDAAA4oHwAGkQYKKr6/CkfAACOqR2A6vkFqis9hWoHAIDDCgegdHiBNurOou+rF8AXnp9/rl7CWHVvns3ddeU4C5kEYEfth/5rrw/WGDrswWvm7X/uXCT49uf3r9VrOKLl1Rk19z/X8vyebtoF43TcouL96w1gCxUvnaGuG2LuvGv+1fLyOzojzQjAYkb/J2TgtR0uFSVopuQnoDYX3w63dAltzvgx214n4eflrW3P1Ee8AaxR7kJZK/NVYP+LxAtBdYX/fwB17X9j7yln356ff9Y62HIL5qpeAKo/a7hPHpGwe3WPse7Kz1JuOtULQGnukMc13sMGz9ENDiGKAMzjxjhLv51sNjebHU5jAjCJ++Fcnfaz07G81vW4OikWgHKf2K7cCSP02NUeR/GR3kf3rlozqlgAKgq8B6Ypvbch30lCDrMoAYAF0mZi2vFWIQBjue5Hq7jDFdf8uMyj3lylANT6uHZxxc9Sa59rrfZcIcdeaFJVCgBUFzIBP2EHtiIAo7jQZ9p/t/0s9IWt2IcAwHDm3Vv2ZAcCMISLez57DvcSABhLmT5iZ5YTABjIjPuc/VmrTAAK/ckq1/Qqu+38buvZU8tdqjKv/ItgMMQOc+3GMbR8qc/PP6tMzGYEAM63cKQemKSv/5NVK9eAJQQAyjtxdO4QA6Yp8zOAKtwza+2w/zPX8PT0Y9yD89Bf/K0dzl0aAYAzTZti06bzzAxowGQCAKeZM78mP5hP/k01YCY/A4Aylv+Y9LoAM7oNbwBwjtFjcfn0fzF6JQIzjQBAAftM/6vd1sMxAgAnGPfQuuSL/y2GLsxLwBwCAI8aOv0H/cpn0YDSBAA2tf/0v6qyTt4SAHjIoAfVWlN10Gq9BIwmALCdWtP/quKaEQDYS91JWnflsQQAjvONYjQ7PJQAwEaqP0RXX38aAYCDTn847TE9Tz8KLwHjCABsocf0v+p0LL0JAEAoAYAjzv0u0e+R+dwj8hVoEAEACCUAsFi/x/+rrsfViQDA3XyRmM+ejyAAsFLvx+TeR9eAAACEEgBYJuEBOeEY6xIAuI+P0avY+dMJAEAoAQAIJQCwRs7H8ZwjLUcAAEIJAEAoAYA7+IMoa9n/cwkALJD2WTzteKsQAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAGABdL+Vsu0461CAOAO/lbLtez/uQQAIJQAAIQSAFgj57N4zpGWIwAAoQQAIJQAwH38QZRV7PzpBACWSfg4nnCMdQkAQCgBgJV6PyD3ProGBADu5mP0fPZ8BAGAxbo+Jnc9rk4EACCUAMAR536R6PewfO4R+f4ziAAAhBIA2EKnl4BOx9KbAMBBp3+X6DE3Tz8K33/GEQDYSPUGVF9/GgGA4zycjmaHhxIA2Evdh+i6K48lALCdipO04poRAHjIoG8UtebpoNX6/jOaAMCmqjSgyjp5SwDgUeMeVPefreNW6PF/AgGAEwxtwJ4ZGLow038OAYACdmvAbuvhGAGAc4x+aN1n5o5eicf/ab6vXgBwq+vkXTgf94kQp/AGAKeZM5qX/FRg2m/q8X8mAYAzTZtf0ybyzN6Y/pMJwMlcwWvtsP8z1zB0Ok9+1djh3KXxMwAo7/WYfnCM+sofRQDgfE9PP1ZN0gMx2GHoe/xfQgBgiIUNeLF8ATcy/VfxM4DzuZpX2W3nd1vPnuzSQgIAA5lun7M/awkAjGXGfcTOLCcAQ7iy57PncC8BgOHE6S17sgMBGMX1PdP+u/309GP/Rc5hK/YhADCPwWcHtiIAA7nW56i1z7VWe67kY9+TAIzlih+t4g5XXPPjMo96cwIAC6RNw7TjrUIAhnPpj1N6b0N+FhpymEUJwAxugBF67GqPo/hI76NrQAAmcSecq9N+djqW17oeVycCMI/74Sz9drLZd5Jmh9OYAEzlrnhc4z1sMDcbHEIUAZjN7fGIhN2re4x1Vx5LABZwnxyTs2/lnqPLLZgr/yLYGte7pco/2LRc5nB5Oeptr5PM89KJN4CV3D+3sEsbPl9vuCQO8AawmFeBTxgxr+3wQuCMNCMAW5CBvxg0n5hfAqejKwHYyA6PeGsZNHd5vV2nXzPORQIB2NHQG3s3Bs0p3m7jXVeOs5BJAHbnzuQYVw5f8qeAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIT6vnoBLPP8/PP2//HT049xK0n2n3/+Y/USxvrvf/179RL40Lc/v3+tXsNNDKAH3TXub+GMHNZ+6H8kKgan33EjCEBn0y5BZ+cWsXP/rYQSCMCZjJjbLbzynKZ3Gf3v6p0BATiTyfKlrS445+vK6P9S1wxsdT9+xJ8C6uD5+eduV9uGS5rP9L+FXVrIG0BhhSZs2ukz1A5o9ipQ4vb0BlBSuefrcgt+hOl/jH2bTwDqqTtJ6678dqbYI+zeZAJQSYPn6AaH8Anz63H2cCYBqKHZ3Gx2OFcm11ns5DQCUEC/WXnV6bjMrHPZzzkEYHedpuRbPY7OtBrBrk4gAPtq+Z3kreqHaU6NY29HE4BNlZ6JB6QdL+xAAHaUOQ0rHrVH1NHs8FACsJ2Kc/AstY7dbJrDPo8jAHupNQFHsAMwjQDsovrPQk9UYis8ls5ktwcRgC3sP+/msycwmgDA3TyQzmfPRxCA9TzqfsTOwFACsJgZ9zn7A+MIwEqm2y122yXfIlax86f7vnoBuXaYazf+Q13Ll/r8/DPt3xSDCQRgjYUj9cAkff2frFq5BsDpBCDCiaNzhxgAp/AzgAVmzs2npx/jHpyH/uJv7dAbn6HXsv/nEoDZpk2xadN5ZgZ2aAC0IQBTzZlfkx/MJ/+mGgBn8TOAVpb/mPS6ADMaSvAGMM/osbh8+r8YvRKBgVMIQBP7TP+r3dYDvCUAk4x7aF3yxf8WQxfmJQAeJwAzDJ3+g37ls2gAbEsACtt/+l9VWSekEYDhBj2o1pqqg1brJQAeIQAl1Zr+VxXXDL0JQD11J2ndlUNLAjCWbxSj2WE4TACKqf4QXX390IkADHT6w2mP6Xn6UXgJgGMEoIwe0/+q07FAXQIAEEoARjn3u0S/R+Zzj8hXIDhAAABCCUAB/R7/r7oeF1QhAEP4IjGfPYd7CcDuej8m9z462JwAAIQSgK0lPCAnHCPsSQDO52P0KnYe7iIAAKEEACCUAOwr5+N4zpHCVgQAIJQAAIQSgJP5gyhr2X+4nQBsKu2zeNrxwg4EACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgA2lfa3WqYdL+xAAE7mb7Vcy/7D7QQAIJQAAIQSgH3lfBbPOVLYigAAhBIAgFACcD5/EGUVOw93EYCtJXwcTzhG2JMAAIQSgN31fkDufXSwOQEYwsfo+ew53EsACuj6mNz1uKAKAQAIJQCjnPtFot/D8rlH5PsPHCAAAKEEoIxOLwGdjgXqEoCBTv8u0WNunn4Uvv/AMQJQTPUGVF8/dCIAY3k4Hc0Ow2ECUE/dh+i6K4eWBKCkipO04pqhNwEYbtA3ilrzdNBqff+BRwhAYVUaUGWdkEYAZhj3oLr/bB23Qo//8CABmGRoA/bMwNCFmf7wOAFoYrcG7LYe4C0BmGf0Q+s+M3f0Sjz+wym+r14AZ7pO3oXzcZ8IAV/yBjDVnNG85KcC035Tj/9wFgGYbdr8mjaRZ/bG9IcTCcACM6fY0Ok8+VVjh+n/3//69+olRLP/5/IzgAivx/SDY9RXfmhDANZ4evqxapIeiMEOQ3+Hx39oRgCWWdiAF8sXcCPTH0Yo8zOAKqPqLubaLXbbJZ+hVym081XmVZkAdLXbdNuN/YFxBGA9M+4jdgaGEgC4W6FvEW3Y8xEEYAsedd+yJzCaAOzi6emHkXdVYis8kM5ktwcRgL3sP/hGswMwTaUAVPmTVQ9KnoC1jt1j6Rzl9rnQpKoUgBy15uBZKh51udlUjh0eSgA2VXEaPiLteGEHArCvEj8LfVz1w/SIOo69Ha1YAAp9XDtL6eH4pR5HZ06NUHRXa82oYgHI1GNKvtXpuIpOq23ZzzkEoIbq30n+0uxwrsyss9jJaQSgkgZzs8EhfMLkepw9nKleAGp9Yhuh7gCtu/LbmV+PqL575aZTvQBwKfgcXW7Bj6g+xVaxb/N9+/P71+o13C1nlNxo2+eO8DP1n3/+Y/USamgz+re9Ez9SMgCX+Mnyrq0uPifoSgO+ZPovJAANLbwQnZd3ycC72oz+KwGYx6C5xbQr0um4hQy8aDb6rwRgKkPnLqdfnfb/sNgStJz7VxWn/0UAkt11ydrtQdrHoPHQf00AZjOSgE0UDUDh/x9A0R0Hmqk7iwoHAIBH1A5A3fACPZSeQrUDAMBh5QNQOr9AadXnT/kAAHBMhwBUjzBQUYPJ0yEAABzQJAANUgwU0mPmNAkAAPfqE4AeQQb212ba9AkAAHdpFYA2WQa21WnOtArApde5AXbTbMJ0CwAAN2oYgGaJBjbRb7Y0DMCl43kC1mo5VXoGAIAvtQ1Ay1wDS3SdJ20DcOl7zoCZGk+SzgG4tD5zwAS9Z0jzAADwkf4B6B1wYJz206N/AC4BZxE4XcLciAjAJeNcAmcJmRgpAbjEnFHgQTmzIigAl6TzChwTNSWyAnAJO7vAXdLmQ1wALnnnGLhF4GRIDMAl8kwDn8icCaEBuKSeb+Ct2GmQG4BL8FkHXiTPgegAXLLPPRA+AdIDcIm/AiCWe18ALhfXAeRx118E4IWrAXK436++/fn9a/Ua9vL09GP1EoBRjP7XvAH8zfUBXbm7/yIA73CVQD/u67d8AvqMz0HQgNH/EW8An3HdQHXu4k94A7iJVwEox+j/kjeAm7iSoBb37C28AdzHqwBszui/nQAcIQOwIaP/XgJwnAzAJoz+YwTgUTIACxn9jxCAc8gATGb0P04AziQDMIHRfxYBGEIJ4HTm/ukEYCwlgAeZ++MIwCRKAHcx9ycQgAXEAN5l6E8mAIuJAeEM/YUEYEeqQEtm/W4EACCUvw0UIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQKj/AXbJVJmJ8dX4AAAAAElFTkSuQmCC" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.soraionai.in/#organization",
+      "name": "SoraionAI",
+      "url": "https://www.soraionai.in/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://www.soraionai.in/assets/logo.png",
+        "width": 512,
+        "height": 512
+      },
+      "image": "https://www.soraionai.in/assets/og-image.png",
+      "slogan": "AI, aapki bhasha mein — AI that speaks your language.",
+      "description": "SoraionAI is an independent AI project from Ahmedabad, India, building open models for the way India actually talks — Hinglish and English.",
+      "email": "bhavesh@soraionai.in",
+      "founder": {
+        "@type": "Person",
+        "name": "Bhavesh Jugesh Kori",
+        "jobTitle": "Founder, SoraionAI",
+        "email": "bhavesh@soraionai.in"
+      },
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Ahmedabad, India",
+        "address": { "@type": "PostalAddress", "addressLocality": "Ahmedabad", "addressCountry": "IN" }
+      },
+      "sameAs": [
+        "https://www.instagram.com/soraionai/",
+        "https://x.com/soraionai",
+        "https://www.threads.com/@soraionai",
+        "https://github.com/Bhaveshkori",
+        "https://huggingface.co/bhavesh122"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.soraionai.in/#website",
+      "name": "SoraionAI",
+      "alternateName": "soraionai.in",
+      "url": "https://www.soraionai.in/",
+      "inLanguage": "en-IN",
+      "publisher": { "@id": "https://www.soraionai.in/#organization" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.soraionai.in/#sora-sink",
+      "name": "Sora-Sink",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Windows, macOS, Linux",
+      "url": "https://www.soraionai.in/",
+      "downloadUrl": "https://huggingface.co/bhavesh122/Sora-Sink-Identity-GGUF",
+      "description": "Sora-Sink is an open model family from SoraionAI that speaks Hinglish and English: a 0.6B identity model (397 MB) and an 8B work model (5.03 GB), both free GGUF weights that run locally with llama.cpp or Ollama. Fine-tuned on Qwen3 (Apache 2.0).",
+      "inLanguage": ["en-IN", "hi-IN"],
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "author": { "@id": "https://www.soraionai.in/#organization" },
+      "publisher": { "@id": "https://www.soraionai.in/#organization" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR", "availability": "https://schema.org/InStock" },
+      "featureList": [
+        "Hinglish and English conversation",
+        "Open GGUF Q4_K_M weights, runs locally",
+        "Identity 0.6B model fine-tuned on 850 identity examples",
+        "Sora-Sink 8B work model",
+        "Router with OpenAI-compatible API (POST /v1/chat/completions)",
+        "No API key required"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.soraionai.in/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Sora-Sink really free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Both models are free to download from Hugging Face — no account, no API key, no per-message cost. You run them on your own machine, so the only cost is your hardware and electricity." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which languages does Sora-Sink speak?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Hinglish and English — including the natural mix of both in one sentence, the way people actually talk. Ask in Hinglish, get Hinglish back; ask in English, get English." }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I run Sora-Sink on my own computer?",
+          "acceptedAnswer": { "@type": "Answer", "text": "That is the point. The weights ship as GGUF Q4_K_M files (397 MB and 5.03 GB) that run with llama.cpp and compatible tools on a normal laptop." }
+        },
+        {
+          "@type": "Question",
+          "name": "What licence is Sora-Sink under?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Sora-Sink is fine-tuned on Qwen3, released under the Apache 2.0 licence. You can use, modify and build on the models — keep the licence and credit notices." }
+        },
+        {
+          "@type": "Question",
+          "name": "Was Sora-Sink trained from scratch?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No — and we say so plainly. SoraionAI fine-tuned the identity model on 850 identity examples and built the routing system that joins the two models. The base is Qwen3, an open model from Alibaba." }
+        },
+        {
+          "@type": "Question",
+          "name": "Who made Sora-Sink?",
+          "acceptedAnswer": { "@type": "Answer", "text": "SoraionAI, founded by Bhavesh Jugesh Kori in Ahmedabad, India. Questions or feedback: bhavesh@soraionai.in." }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <script>document.documentElement.classList.add("js");</script>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -2060,16 +2201,45 @@ reply = client.chat.completions.create(
 
   /* hash router: #/about, #/models, ... are pages; #models/#how/#build stay home anchors */
   var pageTitles = {
-    home: "SoraionAI — Introducing Sora-Sink",
-    about: "About — SoraionAI",
-    models: "Models — SoraionAI",
-    docs: "Docs / API — SoraionAI",
+    home: "SoraionAI — Sora-Sink | Open Hinglish + English AI Models",
+    about: "About SoraionAI — AI That Speaks Your Language",
+    models: "Sora-Sink Models — Free Hinglish AI Downloads | SoraionAI",
+    docs: "Sora-Sink Docs — Run the Models Locally | SoraionAI",
     blog: "Introducing Sora-Sink — SoraionAI Blog",
-    contact: "Contact — SoraionAI",
+    contact: "Contact SoraionAI — Instagram, X, Threads, Email",
     privacy: "Privacy Policy — SoraionAI",
     terms: "Terms of Use — SoraionAI",
-    license: "Licence — SoraionAI"
+    license: "Licence — Sora-Sink Open Weights (Apache 2.0) | SoraionAI"
   };
+  /* per-view SEO: description + social tags follow the hash page;
+     canonical stays on the root URL (search engines ignore fragments) */
+  var pageMeta = {
+    home: "SoraionAI builds Sora-Sink, open AI models that speak Hinglish and English. Download the free GGUF weights on Hugging Face and run them on your own machine — no API key.",
+    about: "SoraionAI is an independent AI project from Ahmedabad, India, founded by Bhavesh Jugesh Kori, building open Hinglish and English models. AI, aapki bhasha mein.",
+    models: "Download Sora-Sink free: Identity 0.6B (397 MB) and Sora-Sink 8B (5.03 GB) GGUF weights on Hugging Face. Hinglish + English, runs locally, Apache 2.0.",
+    docs: "Run Sora-Sink on your machine with llama.cpp or Ollama, or use the router's OpenAI-compatible API. Step-by-step setup for the free Hinglish AI models.",
+    blog: "Introducing Sora-Sink, the first open model family from SoraionAI — a small identity model, a big work model, and a router, built for Hinglish and English.",
+    contact: "Contact SoraionAI: bhavesh@soraionai.in, Instagram, X and Threads @soraionai, GitHub and Hugging Face for the Sora-Sink models.",
+    privacy: "SoraionAI privacy policy: no accounts, no forms, no ad trackers on soraionai.in. Sora-Sink runs on your machine — your prompts stay yours.",
+    terms: "Terms of use for soraionai.in and the Sora-Sink open models from SoraionAI.",
+    license: "Sora-Sink licence: fine-tuned on Qwen3 under Apache 2.0. Download, run, modify and build on the open weights — keep the licence and credit notices."
+  };
+  function setMeta(selector, value){
+    var el = document.querySelector(selector);
+    if (el) el.setAttribute("content", value);
+  }
+  function updateSeo(view){
+    var title = pageTitles[view], desc = pageMeta[view];
+    var url = "https://www.soraionai.in/" + (view === "home" ? "" : "#/" + view);
+    document.title = title;
+    setMeta('meta[name="description"]', desc);
+    setMeta('meta[property="og:title"]', title);
+    setMeta('meta[property="og:description"]', desc);
+    setMeta('meta[property="og:url"]', url);
+    setMeta('meta[property="og:type"]', view === "blog" ? "article" : "website");
+    setMeta('meta[name="twitter:title"]', title);
+    setMeta('meta[name="twitter:description"]', desc);
+  }
   function route(){
     var hash = window.location.hash || "";
     var view = "home", anchor = null;
@@ -2081,7 +2251,7 @@ reply = client.chat.completions.create(
     }
     var changed = document.body.getAttribute("data-view") !== view;
     document.body.setAttribute("data-view", view);
-    document.title = pageTitles[view];
+    updateSeo(view);
     document.querySelectorAll("nav.links a[data-nav]").forEach(function(a){
       var isActive = a.getAttribute("data-nav") === view;
       a.classList.toggle("active", isActive);
